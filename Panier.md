@@ -1,5 +1,5 @@
 # La page panier
-Sur la page panier vous pouvez voir les produits que vous avez ajouté à votre panier et choisir la quantité que vous désirez. Le total du produit ainsi que le total du panier s'actualiseront en temps réel. Une possibilité de supprimer les articles du panier est disponible et un bouton pour continuer les achat est visible en bas à gauche de la page.
+Sur la page panier vous pouvez voir les produits que vous avez ajouté à votre panier et choisir la quantité que vous désirez. Le total du produit ainsi que le total du panier s'actualiseront en temps réel. Une possibilité de supprimer les articles du panier est disponible et un bouton pour continuer les achat est visible en bas à gauche de la page. Pour valider votre panier il vous suffit de cliquer sur le bouton "Paiement".
 
 ## Légende :
 1. **Nom** du produit
