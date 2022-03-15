@@ -1,1 +1,1 @@
-![Logo HubMarket](https://media.discordapp.net/attachments/950313291589222411/953236334397505566/footer-logo.png)
+Documentation proposée par : ![Logo HubMarket](https://media.discordapp.net/attachments/950313291589222411/953236334397505566/footer-logo.png)
